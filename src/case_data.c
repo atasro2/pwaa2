@@ -202,7 +202,7 @@ void InvestigationSetScriptSectionAndFlagTextboxSlide2(u32 section, u32 flagId) 
     SlideTextbox(2);
 }
 
-void sub_8004478(u32 section, u32 flagId) // unused? Set_event2?
+void unused_InvestigationSetScriptSectionAndFlag2(u32 section, u32 flagId) // unused? Set_event2?
 {
     struct OamAttrs *sprite = &gOamObjects[OAM_IDX_INVESTIGATION_ACTIONS];
     u32 i = 0;

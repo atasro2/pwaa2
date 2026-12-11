@@ -59,7 +59,7 @@ void LoadHPBarGraphics(void)
     DmaCopy16(3, GFX_IMG_healthbar_frame_1, OBJ_VRAM0+0x2F80, 0x80);
 }
 
-void sub_801720C(int xPos, int yPos)
+void CalculateHPBarOAMAttributes(int xPos, int yPos)
 {
     struct OamAttrs * next = &gOamObjects[OAM_IDX_HPBAR_SOMETHING];
 
@@ -297,7 +297,7 @@ void AnimateHPBar(void)
         LoadHPBarPaletteIntoSlotOnIntervalByInterval(gPalHPBarLoseLifePalettes, 7);
         SetHPBarOAMAndMatrices(gMain.hpBarX - 8, gMain.hpBarY - 8, gMain.hpBarValue, 444, OAM_IDX_HPBAR_LIFE, 0, 4, 20);
     }
-    sub_801720C(gMain.hpBarX + xOffset, gMain.hpBarY + yOffset);
+    CalculateHPBarOAMAttributes(gMain.hpBarX + xOffset, gMain.hpBarY + yOffset);
 }
 
 void ClearHPBarOAM(void)
