@@ -8,7 +8,6 @@
 #include "animation.h"
 #include "graphics.h"
 #include "m4a.h"
-#include "constants/bg.h"
 #include "constants/process.h"
 
 /* was bg3 in pwaa1 */

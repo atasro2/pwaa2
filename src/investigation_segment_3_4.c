@@ -1,7 +1,6 @@
 #include "global.h"
 #include "main.h"
 #include "investigation.h"
-#include "script.h"
 #include "sound.h"
 #include "case_data.h"
 #include "animation.h"

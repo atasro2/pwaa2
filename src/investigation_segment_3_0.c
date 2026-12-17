@@ -1,7 +1,6 @@
 #include "global.h"
 #include "main.h"
 #include "investigation.h"
-#include "script.h"
 #include "sound.h"
 #include "case_data.h"
 
@@ -1420,7 +1419,8 @@ void InvestigationSegmentSetup_3_0(struct Main *main) {
 void InvestigationRoomSetup_3_0(struct Main *main) {
     DmaFill16(3, 0xFFFF, gExaminationData, 0x1E0);
     switch(main->currentRoomId) {
-        case 0: {if(!GetFlag(0, 0x94)) {
+        case 0: {
+            if(!GetFlag(0, 0x94)) {
                 InvestigationSetScriptSectionAndFlag(0xC6, 0x94);
             }
             else {
@@ -1428,7 +1428,8 @@ void InvestigationRoomSetup_3_0(struct Main *main) {
             }
             break;
         }
-        case 1: {if(!GetFlag(0, 0x95)) {
+        case 1: {
+            if(!GetFlag(0, 0x95)) {
                 InvestigationSetScriptSectionAndFlag(0xCB, 0x95);
             }
             else {

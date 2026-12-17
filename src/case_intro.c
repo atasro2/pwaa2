@@ -2,15 +2,8 @@
 #include "animation.h"
 #include "background.h"
 #include "investigation.h"
-#include "m4a.h"
-#include "sound.h"
-#include "script.h"
 #include "graphics.h"
-#include "court.h"
-#include "case_data.h"
 #include "ewram.h"
-#include "constants/animation.h"
-#include "constants/script.h"
 
 extern u8 * gPsycheLockChainTilemaps[];
 
@@ -237,8 +230,8 @@ void InitNickelSamuraiZoominAnimation(void)
     gIORegisters.lcd_dispcnt |= DISPCNT_MODE_1;
     gIORegisters.lcd_dispcnt &= ~DISPCNT_BG3_ON;
     gIORegisters.lcd_bg2cnt = BGCNT_PRIORITY(2) | BGCNT_CHARBASE(1) | BGCNT_256COLOR | BGCNT_SCREENBASE(30);
-    gIORegisters.lcd_bg2x = -0x40 << 8;
-    gIORegisters.lcd_bg2y = -0x20 << 8;
+    gIORegisters.lcd_bg2x = (u32)(-64) << 8;
+    gIORegisters.lcd_bg2y = (u32)(-32) << 8;
     gIORegisters.lcd_bg2pa = 0;
     gIORegisters.lcd_bg2pb = 0;
     gIORegisters.lcd_bg2pc = 0;

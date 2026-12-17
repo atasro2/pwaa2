@@ -6,7 +6,6 @@
 #include "script.h"
 #include "background.h"
 #include "graphics.h"
-#include "constants/animation.h"
 #include "constants/process.h"
 
 #include "data/animation.h"

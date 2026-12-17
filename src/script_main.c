@@ -5,7 +5,6 @@
 #include "ewram.h"
 #include "graphics.h"
 #include "save.h"
-#include "constants/script.h"
 #include "constants/oam_allocations.h"
 
 static void AdvanceScriptContext(struct ScriptContext *);

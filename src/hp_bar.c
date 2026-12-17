@@ -1,16 +1,11 @@
 #include "global.h"
 #include "animation.h"
-#include "background.h"
-#include "investigation.h"
-#include "m4a.h"
 #include "sound.h"
 #include "script.h"
 #include "graphics.h"
 #include "court.h"
 #include "case_data.h"
 #include "case_intro.h"
-#include "constants/animation.h"
-#include "constants/script.h"
 #include "constants/oam_allocations.h"
 
 u16 gPalHPBarLoseLifePalettes[15][16] = {

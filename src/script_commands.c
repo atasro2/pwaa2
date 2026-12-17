@@ -4,7 +4,6 @@
 #include "script.h"
 #include "sound.h"
 #include "utils.h"
-#include "m4a.h"
 #include "ewram.h"
 #include "background.h"
 #include "investigation.h"
@@ -13,8 +12,6 @@
 #include "court.h"
 #include "save.h"
 #include "psyche_lock.h"
-#include "constants/bg.h"
-#include "constants/script.h"
 #include "constants/songs.h"
 #include "constants/process.h"
 #include "constants/oam_allocations.h"
@@ -424,7 +421,7 @@ bool32 Command0B(struct ScriptContext * scriptCtx)
 
 bool32 Command0C(struct ScriptContext * scriptCtx)
 {
-    if(!gMain.blendMode != 0 && scriptCtx->textSkip > 1)
+    if((!gMain.blendMode) != 0 && scriptCtx->textSkip > 1)
     {
         scriptCtx->scriptPtr++;
         scriptCtx->waitTimer = *scriptCtx->scriptPtr;
@@ -2617,7 +2614,8 @@ bool32 Command64(struct ScriptContext *scriptCtx)
     scriptCtx->scriptPtr++;
     // ! There was dead code here causing gMain to get loaded as gMain+0x1A4 for the SET_PROCESS
     data = gMain.psycheLockData;
-    if(data->enabled) ;
+    if(data->enabled)
+        ;
     SET_PROCESS(INVESTIGATION_PROCESS, 10, 4, 0);
     scriptCtx->scriptPtr++;
     return 1;
@@ -2798,7 +2796,8 @@ bool32 Command71(struct ScriptContext *scriptCtx)
     scriptCtx->scriptPtr++;
     // ! force gMain.psycheLockData load via dead code
     data = gMain.psycheLockData;
-    if(data->enabled) ;
+    if(data->enabled)
+        ;
     switch(var0) {
         case 0:
             SET_PROCESS(INVESTIGATION_PROCESS, 10, 4, 0);
